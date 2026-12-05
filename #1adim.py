@@ -1,12 +1,12 @@
-#1adim.py
+#1step.py
 
-urun_adi= input("urun adi girin:kurutmaMakinesi")
-fiyat= float(input("Fiyat girin: "))
-adet= int(input("Adet girin: "))
+product_name= input("enter the product name:  ")
+price= float(input("enter the price: "))
+number= int(input("enter the number: "))
 
-#2adim %10 indirim
-toplam= fiyat*adet
-indirimli_fiyat= toplam*0.90
+#2step %10 discount
+total= price*number
+discounted_price= total*0.90
 
-#sonuc.py
-print(f"{urun_adi} icin indirimli tutar:{indirimli_fiyat:.2f} TL")
+#results.py
+print(f"{product_name} discounted_rates_for:{discounted_price:.2f} DOLAR")

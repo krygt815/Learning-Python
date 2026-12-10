@@ -1,0 +1,15 @@
+
+
+product_name= input("enter_the_product_name:SmartShop")
+product_price= float(input("enter_the_product_price: "))
+quantity= int(input("please_enter_the_quantity: "))
+total= product_price*quantity
+print("normal_price:", total)
+
+if total>=500:
+   discount= total*0.15
+   print("discount_price:", discount)
+
+else:
+   discount_2=total*0.5
+   print("%5_discount_price:", discount_2)

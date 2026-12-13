@@ -1,0 +1,45 @@
+yorumlar = [
+    "  App opens very slowly ",
+    "GREAT product, I love it!",
+    "AI answers are sometimes wrong",
+    "Very expensive, but the support team is good",
+    "   ",
+    "slow and buggy, I will delete it",
+    "Support team is very helpful, thanks",
+    "Answers come fast but sometimes wrong",
+]
+
+print([y.upper() for y in yorumlar])
+
+
+temiz_yorumlar = []
+for y in yorumlar:
+    temiz= y.strip().lower()
+    if temiz: 
+       temiz_yorumlar.append(temiz)
+print(temiz_yorumlar)
+
+yorum_sayisi= len(temiz_yorumlar)
+en_kisa= min(temiz_yorumlar, key=lambda s: len(s.split()))
+en_uzun= max(temiz_yorumlar, key=lambda s: len(s.split()))             
+print(en_kisa)
+print(en_uzun)
+
+print(len(yorumlar))
+
+sikayetler=["slowly","wrong","expensive","buggy"]
+
+for y in temiz_yorumlar:
+    for kelime in sikayetler:
+        if kelime in y:
+             print(y)
+
+
+sayac = 0 
+for y in temiz_yorumlar:
+   if any(kelime in y for kelime in sikayetler):
+       sayac += 1 
+print("bulundugu_yorum_sayisi;", sayac)
+
+yuzde=round(sayac / yorum_sayisi*100)
+print(yuzde)
